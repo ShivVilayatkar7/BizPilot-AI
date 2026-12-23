@@ -1,0 +1,53 @@
+{
+  "id": "f14124aa-a510-409b-9da5-d803cada8473",
+  "agent_id": "52c65d38-a151-4311-bbcf-dadd184944c2",
+  "name": "What products are available at SmartMart?",
+  "conversation_context": "You want to know what products are available at SmartMart, including details about the business such as pricing, store hours, delivery policy, payment methods, and return policy.",
+  "eval_version": "V2",
+  "created_on": "2026-12-23T03:31:18.923493Z",
+  "created_by": "IBMid-692002D9IF",
+  "updated_at": "2026-12-23T03:31:41.498502Z",
+  "updated_by": "shivvilayatkarcode@gmail.com",
+  "response_summary": "An overview of a retail store's key business information was provided, including its product offerings, pricing, store hours, delivery terms, payment options, and return policy.",
+  "response_summary_enabled": false,
+  "details": {
+    "agent": "recorded_agent",
+    "goals": {
+      "smart_mart_knowledge_base-1": [
+        "summarize"
+      ]
+    },
+    "story": "You want to know what products are available at SmartMart, including details about the business such as pricing, store hours, delivery policy, payment methods, and return policy.",
+    "dataset_name": "c2d87088-8d9a-4828-a961-b4ff33d45016",
+    "goal_details": [
+      {
+        "args": {
+          "query": "SmartMart business overview"
+        },
+        "name": "smart_mart_knowledge_base-1",
+        "type": "tool_call",
+        "summary": null,
+        "keywords": null,
+        "response": null,
+        "tool_name": "smart_mart_knowledge_base",
+        "identifier": null,
+        "arg_matching": {
+          "query": "ignore"
+        }
+      },
+      {
+        "args": null,
+        "name": "summarize",
+        "type": "text",
+        "summary": "An overview of a retail store's key business information was provided, including its product offerings, pricing, store hours, delivery terms, payment options, and return policy.",
+        "keywords": [],
+        "response": "Here's a complete overview of **SmartMart**! 🏪\n\n---\n\n## 🏬 About SmartMart\n**SmartMart** is a retail store specialising in **electronics, computer accessories and everyday technology products**. It is designed to provide customers with quality tech products at affordable prices.\n\n---\n\n## 🛍️ Product Catalogue\nSmartMart offers the following products:\n\n| Product | Price |\n|----------------------|--------|\n| 🖱️ Wireless Mouse | ₹499 |\n| ⌨️ Mechanical Keyboard | ₹1,499 |\n| 🔌 USB-C Cable | ₹199 |\n| 🎧 Bluetooth Headphones | ₹1,299 |\n| 💻 Laptop Stand | ₹799 |\n| 🔋 Power Bank | ₹999 |\n\n---\n\n## 🕘 Business Hours\n- **Monday – Saturday:** 9:00 AM – 8:00 PM\n- **Sunday:** ❌ Closed\n\n---\n\n## 🚚 Delivery Policy\n- Standard delivery: **3–5 business days**\n- Delivery charge: **₹50**\n- **Free delivery** on orders above **₹2,000**\n\n---\n\n## 💳 Payment Methods\n- UPI\n- Cash on Delivery (COD)\n- Debit Cards\n- Credit Cards\n\n---\n\n## 🔄 Return & Refund Policy\n- Returns accepted within **7 days** of delivery\n- Products must be **unused** and in **original packaging**\n- Refunds processed within **5–7 business days** after approval\n\n---\n\n## 📞 Customer Support\nCustomers can reach SmartMart through the **business support channel** for:\n- Product enquiries\n- Order assistance\n- Complaints & returns\n\n---\n\nIs there anything specific you'd like to know more about? 😊",
+        "tool_name": null,
+        "identifier": null,
+        "arg_matching": {}
+      }
+    ],
+    "starting_sentence": "What products are available at SmartMart?",
+    "response_summary_version": "v2"
+  }
+}
